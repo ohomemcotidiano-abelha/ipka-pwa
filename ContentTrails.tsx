@@ -130,4 +130,4 @@ const ContentTrails: React.FC = () => {
   );
 };
 
-export default ContentTrails;
+export default funcion ContentTrails;
