@@ -1,0 +1,8 @@
+{
+  "name": "Psicanálise Perene - Ecossistema Digital",
+  "description": "Uma plataforma luxuosa e integrada para gestão de clientes, trilhas de conhecimento filosófico-artístico e retenção de alunos, unindo psicanálise existencial, arte e negócios.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
